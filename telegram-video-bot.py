@@ -1,9 +1,11 @@
+import os
 import asyncio
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 import yt_dlp
 
-BOT_TOKEN = "ضع توكن البوت هنا"
+# قراءة توكن البوت من Environment Variable
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
